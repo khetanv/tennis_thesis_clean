@@ -1,0 +1,5 @@
+classifier,tour,edge_threshold,bets,hit_rate,roi,t_stat,p_value
+LogisticRegression,WTA,0.02,5549,0.7531,-0.0116,-1.4924,0.1356
+LogisticRegression,WTA,0.05,954,0.7495,-0.01,-0.5307,0.5958
+LogisticRegression,ATP,0.02,2924,0.7459,-0.0151,-1.3946,0.1632
+LogisticRegression,ATP,0.05,155,0.7677,0.0235,0.5119,0.6095

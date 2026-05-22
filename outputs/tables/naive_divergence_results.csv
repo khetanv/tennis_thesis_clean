@@ -1,0 +1,5 @@
+classifier,tour,edge_threshold,bets,hit_rate,roi,std_profit,t_stat,p_value,total_profit,fav_bets,fav_roi,dog_bets,dog_roi
+NaiveDivergence,WTA,0.02,3764,0.6041,0.0018,0.9371,0.1178,0.9063,6.77,2331,0.0143,1433,-0.0186
+NaiveDivergence,WTA,0.05,124,0.5887,0.084,1.043,0.8971,0.3714,10.42,70,-0.1467,54,0.3831
+NaiveDivergence,ATP,0.02,3481,0.5921,0.0022,0.9496,0.1351,0.8925,7.57,2079,-0.0053,1402,0.0133
+NaiveDivergence,ATP,0.05,132,0.5833,0.0292,0.9978,0.3367,0.7369,3.86,77,-0.0621,55,0.1571

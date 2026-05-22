@@ -1,0 +1,5 @@
+step,wta_rows,atp_rows,wta_retained_pct,atp_retained_pct
+1_cleaned_loaded,22131,19102,100.0,100.0
+2_after_drop_tied_odds,21448,18588,96.91,97.31
+3_after_drop_nonfinite,21448,18588,96.91,97.31
+4_final,21448,18588,96.91,97.31

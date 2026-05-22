@@ -1,0 +1,11 @@
+tour,classifier,accuracy,log_loss,brier,roc_auc,train_time_sec,accuracy_rank,log_loss_rank,brier_rank,roc_auc_rank
+ATP,LinearSVM,0.662,0.6054,0.2094,0.6473,0.018,4,1,1,1
+ATP,LogisticRegression,0.663,0.6055,0.2094,0.647,0.3468,2,2,1,2
+ATP,MLP,0.6643,0.6092,0.211,0.6364,0.2308,1,4,4,4
+ATP,RandomForest,0.6626,0.6078,0.2103,0.6406,0.577,3,3,3,3
+ATP,XGBoost,0.6554,0.6159,0.2139,0.6254,0.279,5,5,5,5
+WTA,LinearSVM,0.6861,0.5843,0.2003,0.667,0.0418,3,2,2,2
+WTA,LogisticRegression,0.6876,0.584,0.2002,0.6675,0.7852,1,1,1,1
+WTA,MLP,0.6868,0.587,0.2015,0.6591,0.3022,2,4,4,4
+WTA,RandomForest,0.6845,0.5849,0.2008,0.6628,0.6347,4,3,3,3
+WTA,XGBoost,0.679,0.5921,0.2039,0.6495,0.3138,5,5,5,5

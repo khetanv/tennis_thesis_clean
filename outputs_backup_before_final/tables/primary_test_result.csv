@@ -1,0 +1,2 @@
+test,tour,split_type,surface,side,min_odds,max_odds,edge_threshold,bets,hit_rate,roi,mean_profit,std_profit,t_stat,p_value,total_profit
+PRIMARY,WTA,walkforward,Hard,favourite,1.01,5.0,0.03,3029,0.7418,-0.0107,-0.0107,0.609,-0.9681,0.3331,-32.45

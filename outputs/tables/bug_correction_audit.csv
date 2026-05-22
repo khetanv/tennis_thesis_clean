@@ -1,0 +1,11 @@
+metric,value,note
+total_rows,23027.0,"After basic cleaning (odds > 1.01, ranks present)"
+tied_odds_rows,705.0,Rows where B365W == B365L — no clear favourite
+pct_tied,3.06,Percentage of sample affected by the bug
+mean_tied_odds,1.8721,Mean odds on tied rows — near 1.87 as expected
+old_pipeline_walkforward_roi,0.0431,"Reported WTA walk-forward ROI at 2% edge, 1.50-3.70 band (buggy)"
+new_pipeline_walkforward_roi,-0.0558,Same configuration after correction
+roi_reversal_delta,-0.0989,Magnitude of bug-induced inflation
+tied_cluster_bets_in_old,487.0,Dog bets with odds 1.80-1.95 in old pipeline (mostly tied-odds artefacts)
+tied_cluster_hit_rate_old,0.961,Hit rate on the tied cluster — mathematically impossible in real market
+tied_cluster_total_profit_old,396.66,Units of fake profit attributable to the bug (WTA walk-forward)

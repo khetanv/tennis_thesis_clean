@@ -1,0 +1,5 @@
+tour,split_type,edge_threshold,min_odds,max_odds,bets,hit_rate,roi,mean_profit,std_profit,t_stat,p_value,total_profit
+WTA,walkforward,0.02,1.01,5.0,6141,0.7225,-0.034,-0.034,0.6228,-4.2726,0.0,-208.54
+WTA,walkforward,0.05,1.01,5.0,3531,0.7335,-0.0273,-0.0273,0.6116,-2.6555,0.008,-96.5
+ATP,walkforward,0.02,1.01,5.0,4481,0.6929,-0.0533,-0.0533,0.653,-5.4631,0.0,-238.81
+ATP,walkforward,0.05,1.01,5.0,2478,0.6856,-0.0555,-0.0555,0.6634,-4.1684,0.0,-137.65

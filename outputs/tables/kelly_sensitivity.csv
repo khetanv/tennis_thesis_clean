@@ -1,0 +1,9 @@
+tour,edge_threshold,staking,bets,hit_rate,roi_per_unit,p_value
+WTA,0.02,flat,6141,0.7225,-0.034,0.0
+WTA,0.02,quarter_kelly,6141,0.7225,-0.0262,0.0073
+WTA,0.05,flat,3531,0.7335,-0.0273,0.008
+WTA,0.05,quarter_kelly,3531,0.7335,-0.0274,0.0083
+ATP,0.02,flat,4481,0.6929,-0.0533,0.0
+ATP,0.02,quarter_kelly,4481,0.6929,-0.0528,0.0001
+ATP,0.05,flat,2478,0.6856,-0.0555,0.0
+ATP,0.05,quarter_kelly,2478,0.6856,-0.0541,0.0001

@@ -1,0 +1,11 @@
+step,wta_rows,atp_rows,wta_retained_pct,atp_retained_pct,wta_dropped,atp_dropped
+1_raw_loaded,23336,24930,100.0,100.0,0,0
+2_after_date_valid,23336,24930,100.0,100.0,0,0
+3_after_surface_valid,23336,24930,100.0,100.0,0,0
+4_after_b365_valid,23183,24621,99.34,98.76,153,309
+5_after_pinnacle_valid,23095,24556,98.97,98.5,88,65
+6_after_ranks_valid,23027,24500,98.68,98.28,68,56
+7_after_completed_only,22131,23671,94.84,94.95,896,829
+8_after_bestof3_only,22131,19102,94.84,76.62,0,4569
+9_after_deduplicate,22131,19102,94.84,76.62,0,0
+10_final,22131,19102,94.84,76.62,0,0

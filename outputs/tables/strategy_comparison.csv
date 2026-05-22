@@ -1,0 +1,29 @@
+strategy,tour,threshold,bets,hit_rate,roi,t_stat,p_value
+Naive divergence both-sides,ATP,0.02,3481,0.5921,0.0022,0.1351,0.8925
+XGBoost both-sides,ATP,0.02,8571,0.5408,-0.0582,-5.4298,0.0
+XGBoost fav-only,ATP,0.02,4481,0.6929,-0.0533,-5.4631,0.0
+Naive divergence both-sides,ATP,0.05,132,0.5833,0.0292,0.3367,0.7369
+XGBoost both-sides,ATP,0.05,4746,0.5409,-0.0528,-3.6639,0.0003
+XGBoost fav-only,ATP,0.05,2478,0.6856,-0.0555,-4.1684,0.0
+XGBoost both-sides,ATP,0.07,2933,0.5234,-0.0599,-3.1855,0.0015
+XGBoost fav-only,ATP,0.07,1458,0.6735,-0.0595,-3.3482,0.0008
+XGBoost both-sides,ATP,0.1,1294,0.4845,-0.0739,-2.5324,0.0114
+XGBoost fav-only,ATP,0.1,554,0.6444,-0.0494,-1.5943,0.1114
+XGBoost both-sides,ATP,0.12,781,0.4776,-0.0447,-1.1488,0.251
+XGBoost fav-only,ATP,0.12,292,0.6507,-0.0104,-0.2375,0.8124
+XGBoost both-sides,ATP,0.15,340,0.4735,-0.0077,-0.1253,0.9004
+XGBoost fav-only,ATP,0.15,113,0.6283,-0.0101,-0.1371,0.8912
+Naive divergence both-sides,WTA,0.02,3764,0.6041,0.0018,0.1178,0.9063
+XGBoost both-sides,WTA,0.02,9869,0.5946,-0.0425,-4.6399,0.0
+XGBoost fav-only,WTA,0.02,6141,0.7225,-0.034,-4.2726,0.0
+Naive divergence both-sides,WTA,0.05,124,0.5887,0.084,0.8971,0.3714
+XGBoost both-sides,WTA,0.05,5543,0.6092,-0.0405,-3.4242,0.0006
+XGBoost fav-only,WTA,0.05,3531,0.7335,-0.0273,-2.6555,0.008
+XGBoost both-sides,WTA,0.07,3368,0.5989,-0.0347,-2.2299,0.0258
+XGBoost fav-only,WTA,0.07,2065,0.7259,-0.0276,-2.0161,0.0439
+XGBoost both-sides,WTA,0.1,1326,0.5535,-0.0432,-1.6258,0.1042
+XGBoost fav-only,WTA,0.1,706,0.6969,-0.0288,-1.1583,0.2471
+XGBoost both-sides,WTA,0.12,719,0.509,-0.0671,-1.7872,0.0743
+XGBoost fav-only,WTA,0.12,338,0.642,-0.0681,-1.7577,0.0797
+XGBoost both-sides,WTA,0.15,300,0.47,-0.0769,-1.2452,0.214
+XGBoost fav-only,WTA,0.15,114,0.6228,-0.0651,-0.9315,0.3536
